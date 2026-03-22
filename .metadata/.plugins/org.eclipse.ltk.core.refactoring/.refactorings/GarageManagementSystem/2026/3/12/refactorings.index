@@ -1,0 +1,10 @@
+1774017259392	Rename package 'Dao'
+1774017278987	Rename package 'Main'
+1774017289398	Rename package 'Model'
+1774017297703	Rename package 'Service'
+1774017314900	Rename package 'Util'
+1774020752431	Rename type 'CustomerDAo'
+1774020767642	Rename type 'BillDAo'
+1774020779897	Rename type 'ServiceDAo'
+1774020793348	Rename type 'VehicleDAo'
+1774021807710	Delete element

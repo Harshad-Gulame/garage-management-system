@@ -1,0 +1,9 @@
+package main;
+import java.util.List;
+import java.util.Scanner;
+
+import dao.CustomerDAO;
+import model.Customer;
+public class MainApp {
+
+}

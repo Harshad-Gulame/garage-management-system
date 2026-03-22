@@ -1,0 +1,9 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+module GarageManagementSystem {
+	requires java.sql;
+}

@@ -1,0 +1,85 @@
+package ui;
+
+import javax.swing.*;
+import java.awt.Font;
+
+public class Dashboard {
+
+	  public Dashboard() {
+
+        JFrame frame = new JFrame("Garage Management System");
+        
+        frame.getContentPane().setBackground(new java.awt.Color(240, 248, 255));
+        
+        frame.setSize(500, 400);
+        frame.setLayout(null);
+        
+        JButton btnCustomer = new JButton("Add Customer");
+
+        btnCustomer.setBackground(new java.awt.Color(0, 123, 255));
+        btnCustomer.setForeground(java.awt.Color.BLACK);
+
+        btnCustomer.setBounds(100, 100, 200, 40);
+        frame.add(btnCustomer);
+        
+        Font font = new Font("Arial", Font.BOLD, 14);
+
+        btnCustomer.setFont(font);
+        frame.setFont(font);
+
+        btnCustomer.setBounds(150, 50, 200, 40);
+        frame.add(btnCustomer);
+
+        JButton btnVehicle = new JButton("Add Vehicle");
+        btnVehicle.setBounds(150, 110, 200, 40);
+        frame.add(btnVehicle);
+
+        JButton btnService = new JButton("Add Service");
+        btnService.setBounds(150, 170, 200, 40);
+        frame.add(btnService);
+
+        JButton btnBill = new JButton("Generate Bill");
+        btnBill.setBounds(150, 230, 200, 40);
+        frame.add(btnBill);
+        
+        btnCustomer.addActionListener(e -> {
+            new CustomerForm(); // open customer form
+        });
+        
+        frame.setVisible(true);
+        
+        btnVehicle.addActionListener(e -> new VehicleForm());
+        
+        btnService.addActionListener(e -> new ServiceForm());
+        
+        btnBill.addActionListener(e -> new BillForm());
+        
+        btnBill.addActionListener(e -> new BillForm());
+        
+        JButton btnViewCustomers = new JButton("View Customers");
+        btnViewCustomers.setBounds(150, 290, 200, 40);
+        frame.add(btnViewCustomers);
+
+        btnViewCustomers.addActionListener(e -> new ViewCustomers());
+        
+        JButton btnViewVehicles = new JButton("View Vehicles");
+        btnViewVehicles.setBounds(370, 50, 200, 40);
+        frame.add(btnViewVehicles);
+
+        JButton btnViewServices = new JButton("View Services");
+        btnViewServices.setBounds(370, 110, 200, 40);
+        frame.add(btnViewServices);
+
+        JButton btnViewBills = new JButton("View Bills");
+        btnViewBills.setBounds(370, 170, 200, 40);
+        frame.add(btnViewBills);
+        
+        btnViewVehicles.addActionListener(e -> new ViewVehicles());
+        btnViewServices.addActionListener(e -> new ViewServices());
+        btnViewBills.addActionListener(e -> new ViewBills());
+        
+        
+        
+         
+    }
+}

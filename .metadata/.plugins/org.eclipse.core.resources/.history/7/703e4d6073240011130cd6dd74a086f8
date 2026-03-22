@@ -1,0 +1,12 @@
+package main;
+import java.util.List;
+import java.util.Scanner;
+
+import dao.CustomerDAO;
+import model.Customer;
+public class MainApp {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		CustomerDAO dao = new CustomerDAO();
+	}
+}

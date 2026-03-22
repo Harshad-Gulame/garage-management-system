@@ -1,0 +1,7 @@
+package util;
+
+public class DBConnection {
+//	public static Connection getConnection() {
+//        // your JDBC code
+//    }
+}

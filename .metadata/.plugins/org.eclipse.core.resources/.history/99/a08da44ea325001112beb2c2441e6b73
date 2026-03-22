@@ -1,0 +1,13 @@
+package ui;
+
+import javax.swing.*;
+
+public class Dashboard {
+
+    public static void main(String[] args) {
+
+        JFrame frame = new JFrame("Garage Management System");
+        frame.setSize(500, 400);
+        frame.setLayout(null);
+    }
+}

@@ -1,0 +1,17 @@
+package ui;
+
+public class LoginForm {
+
+	JButton loginBtn = new JButton("Login");
+
+	loginBtn.addActionListener(e -> {
+	    String user = usernameField.getText();
+	    String pass = passwordField.getText();
+
+	    if(user.equals("admin") && pass.equals("1234")) {
+	        new Dashboard();
+	    } else {
+	        JOptionPane.showMessageDialog(frame, "Invalid Credentials");
+	    }
+	});
+}

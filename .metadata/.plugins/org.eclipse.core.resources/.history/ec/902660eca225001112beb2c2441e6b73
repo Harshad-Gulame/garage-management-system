@@ -1,0 +1,35 @@
+package ui;
+
+import javax.swing.*;
+
+public class CustomerForm {
+
+    public static void main(String[] args) {
+
+        JFrame frame = new JFrame("Add Customer");
+        frame.setSize(400, 300);
+        frame.setLayout(null);
+
+        JLabel nameLabel = new JLabel("Name:");
+        nameLabel.setBounds(50, 50, 100, 30);
+        frame.add(nameLabel);
+
+        JTextField nameField = new JTextField();
+        nameField.setBounds(150, 50, 150, 30);
+        frame.add(nameField);
+
+        JLabel phoneLabel = new JLabel("Phone:");
+        phoneLabel.setBounds(50, 100, 100, 30);
+        frame.add(phoneLabel);
+
+        JTextField phoneField = new JTextField();
+        phoneField.setBounds(150, 100, 150, 30);
+        frame.add(phoneField);
+
+        JButton btn = new JButton("Add");
+        btn.setBounds(150, 150, 100, 30);
+        frame.add(btn);
+
+        frame.setVisible(true);
+    }
+}
